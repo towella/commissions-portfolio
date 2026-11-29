@@ -46,3 +46,5 @@ npm run build
 ```sh
 npm run lint
 ```
+
+[Vue with Github Pages](https://dev.to/ishmam_abir/publish-a-vuejs-3vite-project-on-github-pages-2a0b)

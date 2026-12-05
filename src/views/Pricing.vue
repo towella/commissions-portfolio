@@ -3,7 +3,7 @@
 
 <template>
   <header-footer-page>
-    <p>Pricing</p>
+    <h1>Rates and Pricing</h1>
   </header-footer-page>
 </template>
 

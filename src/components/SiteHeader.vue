@@ -13,7 +13,10 @@
 
 <template>
     <div id="header">
-        <router-link id="logo" :to="{name: 'Home'}">AnT Art</router-link>
+        <div id="logo-wrapper">
+            <router-link id="logo" :to="{name: 'Home'}">AnT Art</router-link>
+            <a id="handle" href="https://www.instagram.com/_ant_art__">@_AnT_Art__</a>
+        </div>
 
         <div id="header-options">
             <router-link class="header-option" :to="{name: 'Portfolio'}">Portfolio</router-link>
@@ -36,15 +39,27 @@
 
 }
 
-#logo {
+#logo-wrapper {
+    display: flex;
+    flex-direction: column;
     padding: 10px;
     margin: 0px;
+}
+
+#logo {
     font-family: "Just Another Hand", cursive;
     font-weight: 400;
     font-style: normal;
     font-size: 50px;
     text-decoration: none;
     color: black;
+}
+
+#handle {
+    font-weight: 300;
+    font-size: 15px;
+    margin: 0;
+    text-decoration: none;
 }
 
 #header-options {
@@ -54,7 +69,7 @@
 .header-option {
     text-align: center;
     padding: 10px;
-    padding-top: 20px;
+    padding-top: 30px;
     border-left: 1px solid var(--border-grey);
     text-decoration: none;
     color: black;

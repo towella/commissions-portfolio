@@ -6,9 +6,11 @@ import App from './App.vue'
 import SiteHeader from './components/SiteHeader.vue'
 import SiteFooter from './components/SiteFooter.vue'
 import HeaderFooterPage from './components/HeaderFooterPage.vue'
+import Accordion from './components/Accordion.vue'
 
 const app = createApp(App)
 app.component('site-header', SiteHeader)
 app.component('site-footer', SiteFooter)
 app.component('header-footer-page', HeaderFooterPage)
+app.component('accordion', Accordion)
 app.use(router).mount('#app')

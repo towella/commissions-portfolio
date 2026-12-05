@@ -3,7 +3,6 @@
 
 <template>
   <header-footer-page>
-    <p contenteditable>Home</p>
   </header-footer-page>
 </template>
 

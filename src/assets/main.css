@@ -4,6 +4,7 @@
   /* Core Colours */
   --background-white: #D9D9D9;
   --dark-background-cream: #C0C0C0;
+  --darkest-cream: #8f8f8f;
   --border-grey: #353535;
 
   /* Box Shadow */
@@ -27,6 +28,14 @@ html, body, #app {
   height: 100%;
 }
 
-p {
+h1 {
+  text-align: center;
+}
+
+h2, p {
     margin-left: 10px;
+}
+
+h3 {
+  margin-left: 30px;
 }

@@ -3,7 +3,7 @@
 
 <template>
   <header-footer-page>
-    <p>Portfolio</p>
+    <h1>Portfolio</h1>
   </header-footer-page>
 </template>
 

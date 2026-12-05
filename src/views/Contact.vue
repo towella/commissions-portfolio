@@ -3,7 +3,7 @@
 
 <template>
   <header-footer-page>
-    <p>Contact</p>
+    <h1>Contact Me</h1>
   </header-footer-page>
 </template>
 

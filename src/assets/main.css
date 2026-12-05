@@ -12,6 +12,9 @@
   --shadow-vertical: 5px;
   --shadow-blur: 15px;
   --shadow-color: rgb(95, 95, 95);
+
+  /* Used only by Grid component but defined here as :root vars can not easily be defined in scoped style tags */
+  --grid-column-and-row-spacing: 10px;
 }
 
 html, body, header, footer {

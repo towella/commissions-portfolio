@@ -1,0 +1,73 @@
+<script lang="ts">
+    import { defineComponent } from 'vue';
+
+    export default defineComponent({
+        data() {
+            return {
+                // layout
+                rows: [] as Array<Array<String | undefined>>,
+
+                // styling
+                gridColumnWidth: "" as String,
+                gridWidthPercentageOfPage: "" as String,
+            };
+        },
+
+        async beforeMount() {
+            this.gridColumnWidth = (100 / this.columns).toString() + "%";
+            this.gridWidthPercentageOfPage = this.gridWidthPercentage ? this.gridWidthPercentage.toString() + "%" : "90%";
+            await this.getRows();
+        },
+
+        methods: {
+            async getRows() {
+                let row: Array<String | undefined> = [];
+                for (let i: number = 0; i < this.images.length; i++) {
+                    if (i % this.columns == 0 && i != 0) {
+                        this.rows.push(row);
+                        row = [];
+                    }
+                    row.push(this.images[i]);
+                }
+                this.rows.push(row);
+            }
+        },
+
+        props: {
+            // specifying props this way forces them to be provided (won't be undefined)
+            columns: {type: Number, required: true},
+            images: {type: Array<String | undefined>, required: true},
+            gridWidthPercentage: Number,
+        },
+    });
+</script>
+
+<template>
+    <div class="grid">
+        <div class="row" v-for="r in rows">
+            <img class="cell" v-for="c in r" :src="c" alt="">
+        </div>
+    </div>
+</template>
+
+<style scoped>
+.grid {
+    width: v-bind('gridWidthPercentageOfPage');
+    margin: 20px auto;
+    padding: 20px;
+    background-color: var(--dark-background-cream);
+    border-radius: 10px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-evenly;
+    padding: var(--grid-column-and-row-spacing);
+}
+
+.cell {
+    /* https://stackoverflow.com/questions/47322875/vue-js-dynamic-style-with-variables */
+    width: v-bind('gridColumnWidth');
+    padding: var(--grid-column-and-row-spacing);
+}
+</style>

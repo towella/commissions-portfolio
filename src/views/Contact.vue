@@ -6,11 +6,11 @@
     <h1>Contact Me</h1>
     <div class="contacts">
       <div class="contact">
-        <img id="instagram-img" src="../assets/instagram.webp" alt="Instagram logo">
+        <img id="instagram-img" src="../assets/icons/instagram.webp" alt="Instagram logo">
         <a id="instagram-contact" href="https://www.instagram.com/_ant_art__">@_AnT_Art__</a>
       </div>
       <div class="contact">
-        <img id="gmail-img" src="../assets/gmail.webp" alt="Gmail logo">
+        <img id="gmail-img" src="../assets/icons/gmail.webp" alt="Gmail logo">
         <p id="email-contact">EMAIL@gmail.com</p>
       </div>
     </div>

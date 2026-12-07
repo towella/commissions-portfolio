@@ -21,6 +21,22 @@
     <accordion :titleText="'Can I commission multiple pieces at the same time?'">
       <p>Absolutely! Even if they're not related to each other. However it will take longer to complete since I'll be doing more work and they'll each be priced as usual unless otherwise specified/agreed upon.</p>
     </accordion>
+
+    <accordion :titleText="'I have a problem/question about **section** of your ToS. What can I do?'">
+      <p>Please feel free to contact me with any questions or inquiries you may have about my ToS. I'm more than happy to clear up questions and possibly negotiate about certain parts of it (depending on the section). Letting me know helps me improve it for future clients!</p>
+    </accordion>
+
+    <accordion :titleText="'I really like this specific piece from your portfolio. Can I buy it?'">
+      <p>Unfortunately currently I don't have the means to sell prints or merch of my work and the usage rights for my personal work and previous commissions is not for sale. Feel free to ask for a work in my portfolio to be used as reference for a new commission though!</p>
+    </accordion>
+
+    <accordion :titleText="'I want to commission you, but I don\'t understand why you are so anti-AI'">
+      <p>Short answer is, generative AI steals from artists. It is inherently incapable of creativity or originality by nature of its construction. It is disasterous on an environmental level as well as a social level. Arguing that AI stealing from artists is equivalent to human inspiration missess the critical human layer that all ideas, experiences, beliefs and feelings are transformed through prior to being presented as art, that AI has no ability to reproduce, that creates the distinction between direct theft and inspiration.</p>
+    </accordion>
+
+    <accordion :titleText="'As part of a commission am I going to receive the .psd/.kra/.prc file?'">
+      <p>No, for all commissions I retain ownership of the original art file(s) both for my own records/reference and for the ability to assert my authorship of the work if required. If you require the original file for a specific reason, let me know and I may be able to either give you just the layers you need or otherwise resolve your request :)</p>
+    </accordion>
   </header-footer-page>
 </template>
 

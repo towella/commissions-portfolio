@@ -20,8 +20,10 @@
 <style scoped>
 .contacts {
   display: flex;
-  width: fit-content;
+  width: 80%;
+  flex-flow: row wrap;
   margin: auto;
+  padding: 20px;
   justify-content: space-evenly;
   background-color: var(--dark-background-cream);
   border-radius: 10px;
@@ -30,7 +32,7 @@
 .contact {
   display: flex;
   align-items: center;
-  margin: 30px;
+  margin: 10px;
 }
 
 img {

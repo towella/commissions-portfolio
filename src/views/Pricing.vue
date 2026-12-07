@@ -68,8 +68,10 @@
   /* Put scrollbar on the left of the element */
   direction: rtl;
   background-color: var(--dark-background-cream);
-  width: 15%;
-  height: 100%;
+  min-width: 15%;
+  max-width: 40%;
+  width: fit-content;
+  height: 90%;
   margin-bottom: 20px;
   text-align: left;
 }
@@ -88,7 +90,7 @@
 
 a {
   display: block;
-  padding: 20px;
+  padding: 25px;
   color: black;
   text-decoration: none;
   border-bottom: 1px solid var(--border-grey);

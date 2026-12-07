@@ -47,7 +47,7 @@
 }
 
 #logo {
-    font-family: "Just Another Hand", cursive;
+    font-family: "Just Another Hand", "comic sans";
     font-weight: 400;
     font-style: normal;
     font-size: 50px;

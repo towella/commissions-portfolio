@@ -6,7 +6,7 @@
     <h1>Terms of Service</h1>
 
     <accordion :titleText="'General'">
-      <p>By proceeding with any commission, you agree to these terms and conditions of service. I reserve the right to decline any commission for any reason, including the nature of the content, lack of timely payment or difficulty or inability to communicate requirements of the commission effectively. Commissions must be explicitly accepted by me in writing via email and all major communications around a commission (e.g. reference photos, exclusivity or attribution requests, payment confirmation, delivery of work) will occur over email. Other forms of communication post getting in touch about possible work will not be accepted under these terms and conditions but will be valid and may be used for design revisions.</p>
+      <p>By proceeding with any commission, you agree to these terms and conditions of service. I reserve the right to decline any commission for any reason, including the nature of the content, breach of my AI policy, lack of timely payment or difficulty or inability to communicate requirements of the commission effectively. Commissions must be explicitly accepted by me in writing via email and all major communications around a commission (e.g. reference photos, exclusivity or attribution requests, payment confirmation, delivery of work) will occur over email. Other forms of communication post getting in touch about possible work will not be accepted under these terms and conditions but will be valid and may be used for design revisions.</p>
     </accordion>
 
      <accordion :titleText="'Content'">
@@ -16,11 +16,11 @@
       </accordion>
 
      <accordion :titleText="'Payments and Pricing'">
-        <p>All payments are taken through PayPal or by direct bank transfer. Full payment or an agreed percentage is required before beginning the commission. Final pricing shown on my website, social media, etc is subject to change over time at my discretion (but will not change once a commission has been accepted) and may additionally fluctuate per commission based on proposed design complexity and other fees such as exclusivity requests, removal of signature/attribution, delayed payment, ineffective communication, etc.</p>
+        <p>All payments are taken through PayPal or by direct bank transfer. Full payment or an agreed percentage is required before beginning the commission. Final pricing shown on my website, social media, etc is subject to change over time at my discretion (but will not change for a given piece once a commission has been accepted) and may additionally fluctuate per commission based on proposed design complexity and other fees such as exclusivity requests, removal of signature/attribution, delayed payment, ineffective communication, etc.</p>
      </accordion>
 
      <accordion :titleText="'Revisions'">
-        <p>Two major revisions are allowed during the sketch phase or one complete redo. Afterwards, up to five minor revisions are allowed. During the line-art phase, this includes redrawing specific parts, but afterwards, redrawing any part would incur an additional fee.</p>
+        <p>Two major revisions or one complete redo are allowed during the sketch phase. Afterwards, up to five minor revisions are allowed. During the line-art phase, this includes redrawing specific parts, but afterwards, redrawing any part would incur an additional fee.</p>
         <p>Minor revision examples: Adding a heart and a star shape next to the character, changing the colours of a specific part, editing the overall colour balance of the piece, slightly moving or warping a certain part of the drawing.</p>
         <p>For some very simple styles, a different workflow is applied, where there is less communication throughout the process, and only 1 minor revision is allowed at the end. You will be notified if this is the case.</p>
       </accordion>
@@ -44,13 +44,17 @@
           <p>Please contact me separately to discuss details. Commercial prices are tailored to individual cases, as it would not be fair to charge a small channel/profile with 200 subscribers the same as an established one with millions. Commercial rights are also dependent on individual cases and needs.</p>
       </accordion>
 
-      <accordion :titleText="'IN ALL CASES'">
-          <p>It is strictly prohibited to use artwork in any relation to generative AI. This includes feeding it as training data to an AI model, altering it in any way with AI, making variations of it with AI, and more. Using my artwork for Crypto or NFT purposes is also forbidden, as well as misattributing the artwork to another person. Furthermore, misrepresenting me by using the artwork in the context of hate-speech, violent extremism, harassment, or discrimination (including but not limited to ethnicity, religion, gender identity, sexual orientation, and disability), is also prohibited. The art must not under any circumstances (other than those agreed to in writing) be used without the included artist signature or some other form of attribution.</p>
+      <accordion :titleText="'In All Cases'">
+          <p>Using my artwork for Crypto or NFT purposes is forbidden, as well as misattributing the artwork to another person. Furthermore, misrepresenting me by using the artwork in the context of hate-speech, violent extremism, harassment, or discrimination (including but not limited to ethnicity, religion, gender identity, sexual orientation, and disability), is also prohibited. The art must not under any circumstances (other than those agreed to in writing) be used without the included artist signature or some other form of attribution.</p>
       </accordion>
     </accordion>
 
+     <accordion :titleText="'AI'">
+          <p>AnT Art maintains a strong anti generative AI stance. It is strictly prohibited to use artwork in any relation to generative AI. This includes feeding it as training data to an AI model, altering it in any way with AI, making variations of it with AI, and more. AI reference materials will not be accepted and may result in the cancellation of your commission without refund.</p>
+      </accordion>
+
     <accordion :titleText="'Refunds'">
-      <p>Once work has started, refunds are generally not provided unless I am unable to complete the project or am not able to meet a previously specified and agreed upon deadline. If you need to cancel before work begins, please contact me immediately.</p>
+      <p>Once work has started, refunds are generally not provided unless I am unable to complete the project or am not able to meet a previously specified and agreed upon deadline. If you need to cancel before work begins, please contact me immediately. Late cancellations will not receive refunds.</p>
     </accordion>
 
     <accordion :titleText="'Communication'">

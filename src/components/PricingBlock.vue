@@ -1,21 +1,21 @@
 <script lang="ts">
     import { defineComponent } from 'vue';
 
-  export default defineComponent({
-    data() {
-      return {
-      };
-    },
+    export default defineComponent({
+        data() {
+            return {
+            };
+        },
 
-    props: {
-        src: {type: String, required: true},
-    }
-  });
+        props: {
+            src: {type: String, required: true},
+        }
+    });
 </script>
 
 <template>
     <div class="block">
-        <img :src="src" alt="">
+        <img :src="src">
         <div>
             <slot></slot>
         </div>

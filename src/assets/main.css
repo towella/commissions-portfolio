@@ -13,6 +13,9 @@
   --shadow-blur: 15px;
   --shadow-color: rgb(95, 95, 95);
 
+  --open: rgb(33, 142, 96);
+  --closed: rgb(228, 19, 19);
+
   /* Used only by Grid component but defined here as :root vars can not easily be defined in scoped style tags */
   --grid-column-and-row-spacing: 10px;
 }
@@ -41,4 +44,8 @@ h2, p {
 
 h3 {
   margin-left: 30px;
+}
+
+img {
+  object-fit: contain;
 }

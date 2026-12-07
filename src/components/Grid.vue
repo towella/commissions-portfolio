@@ -45,7 +45,7 @@
 <template>
     <div class="grid">
         <div class="row" v-for="r in rows">
-            <img class="cell" v-for="c in r" :src="c" alt="">
+                <img v-for="c in r" loading="lazy" :src="'./src/assets/art/'+c">
         </div>
     </div>
 </template>
@@ -61,13 +61,20 @@
 
 .row {
     display: flex;
+    /* padding: var(--grid-column-and-row-spacing); */
     justify-content: space-evenly;
-    padding: var(--grid-column-and-row-spacing);
 }
 
-.cell {
+img {
     /* https://stackoverflow.com/questions/47322875/vue-js-dynamic-style-with-variables */
     width: v-bind('gridColumnWidth');
     padding: var(--grid-column-and-row-spacing);
+    object-fit: contain;
+    transition: padding 0.5s;
+}
+
+img:hover {
+    padding: 0;
+    transition: padding 0.5s;
 }
 </style>

@@ -34,6 +34,12 @@
 
 img {
     margin-right: 30px;
-    width: 40%;
+    max-width: 40%;
+}
+
+@media (max-width: 710px) {
+    .block {
+        width: 80%;
+    }
 }
 </style>

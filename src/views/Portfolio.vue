@@ -6,6 +6,7 @@
       return {
         // layout
         gridColumns: 3 as Number,
+        sidebarToggle: false as Boolean,
         // styling
         portfolioWidth: 60 as Number,
         portfolioWidthStringPercentage: "" as String,
@@ -37,7 +38,7 @@
 <template>
   <header-footer-page>
     <div class="page">
-
+<!-- 
       <div class="sidebar">
         <a href="#fan-art">Fan Art</a>
         <a href="#paintings">Paintings</a>
@@ -45,7 +46,7 @@
         <a href="#stickers">Stickers</a>
         <a href="#characters">Characters</a>
         <a href="#other">Other</a>
-      </div>
+      </div> -->
 
       <div class="main-page">
         <h1>Portfolio</h1>

@@ -77,4 +77,10 @@ img:hover {
     padding: 0;
     transition: padding 0.5s;
 }
+
+@media (max-width: 710px) {
+    .grid {
+        width: 80%;
+    }
+}
 </style>

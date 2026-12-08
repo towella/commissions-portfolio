@@ -49,3 +49,18 @@ h3 {
 img {
   object-fit: contain;
 }
+
+@media (max-width: 710px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+  p {
+    font-size: 15px;
+    margin: 6px;
+  }
+}

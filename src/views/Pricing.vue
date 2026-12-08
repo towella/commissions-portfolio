@@ -5,13 +5,13 @@
   <header-footer-page>
     <div class="page">
 
-      <div class="sidebar">
+      <!-- <div class="sidebar">
         <a href="#single-char-no-bg">Single Character (No Background)</a>
         <a href="#single-char-simple-bg">Single Character (Simple Background)</a>
         <a href="#single-char-complex-bg">Single Character (Complex Background)</a>
         <a href="#painting">Painting</a>
         <a href="#simple-card">Simple Card</a>
-      </div>
+      </div> -->
 
       <div class="main-page">
         <h1 id="page-title">Rates and Pricing</h1>
@@ -100,5 +100,11 @@ a {
 a:hover {
   color: white;
   background-color: var(--darkest-cream);
+}
+
+@media (max-width: 710px) {
+  h2 {
+    font-size: 20px;
+  }
 }
 </style>

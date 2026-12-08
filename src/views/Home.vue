@@ -75,4 +75,10 @@ h2 {
   height: 100%;
   align-items: center;
 }
+
+@media (max-width: 710px) {
+  .commissions-indicator {
+    border-width: 5px;
+  }
+}
 </style>

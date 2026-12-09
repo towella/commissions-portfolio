@@ -4,7 +4,8 @@
     export default defineComponent({
         data() {
             return {
-                pathToPublic: '/commissions-portfolio/',
+                // https://stackoverflow.com/questions/71083110/vue-uncaught-referenceerror-process-is-not-defined
+                pathToPublic: import.meta.env.BASE_URL,
             };
         },
 

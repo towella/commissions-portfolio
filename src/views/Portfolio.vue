@@ -12,25 +12,57 @@
         portfolioWidthStringPercentage: "" as String,
 
         // content
-        fanArt: ['blookie.webp', 'hometown-lake.webp', 'lechonk-and-swadloon.webp', 'queens-station.webp', 'hugh-morris.webp',
-                'little-ghost-paint.webp', 'doctor-who.webp',] as Array<String>,
-        paintings: ['moment-of-the-blessing.webp', 'duck-playground.webp'] as Array<String>,
-        cardsInvitesPosters: ['adulting-card.webp', '18th-flowers-card.webp', 'christmas-card-commission-2026.webp',
-                              'reece-card.webp', 'silly-goose-card.webp', '2-year-anniversary-card.webp',
-                              'tufting-invite.webp', 'musical-poster.webp',] as Array<String>,
-        stickers: ['anti-ai-stickers.webp', 'christmas-sticker-commission-2026.webp', 
-                  'silly-goose-sticker.webp',] as Array<String>,
-        characters: ['glass-case.webp', 'falling.webp', 'roof-monster.webp', 'aroace-cat.webp', 
-                    'bi-pigeon.webp', 'enby-frog.webp', 'aahhhhhh.webp', 'cauldron.webp', 'lollipop.webp',
-                    'ghost.webp', 'blood-moon.webp', 'pumpkin.webp', 'bat.webp', 'spider.webp', 'bauble.webp',
-                    'exam.webp', 'radio.webp', 'messages.webp', 'book.webp', 'i-pod.webp', 'magnifying-glass.webp',
-                    ] as Array<String>,
-        other: ['recursive-brain.webp'] as Array<String>,
+        fanArt: [['blookie.webp', 'Napstablook from Undertale listening to music on the floor'], 
+                ['hometown-lake.webp', 'Kris and Susie from Deltarune at the hometown lake'], 
+                ['lechonk-and-swadloon.webp', 'The Pokemon Lechonk and Swadloon cuddled up under a tree in the sun'], 
+                ['queens-station.webp', "Little Ghost and Quirrel from Hollow Knight sitting at Queen's Station"],
+                ['hugh-morris.webp', "Hugh Morris from the game Tomodachi Life"],
+                ['little-ghost-paint.webp', 'Painting of Little Ghost from Hollow Knight'],
+                ['doctor-who.webp', 'The TARDIS from Doctor Who flies through the Time Vortex'],] as Array<[String, String]>,
+        paintings: [['moment-of-the-blessing.webp', "Divine creature tearing it's chest open, giving light to a small town"],
+                ['duck-playground.webp', 'Autumnal tree below a cloudy sky surrounded by greenery']] as Array<[String, String]>,
+        cardsInvitesPosters: [['adulting-card.webp', 'Messy prison cell with alcohol, drugs and other detritus'],
+                ['18th-flowers-card.webp', '18th birthday card with flowers and decorative front'],
+                ['christmas-card-commission-2026.webp', 'Christmas card with two people holding cats in front of a christmas tree'],
+                ['reece-card.webp', 'Heavy metal band style text on the back of a card, and a hippo with drum sticks on the front'],
+                ['silly-goose-card.webp', '1930s cartoon goose card with happy birthday text'],
+                ['2-year-anniversary-card.webp', 'Personalised 2 year anniversary card'],
+                ['tufting-invite.webp', '18th birthday tufting party invitation'],
+                ['musical-poster.webp', "Poster for the musical 'But I Didn't'"],] as Array<[String, String]>,
+        stickers: [['anti-ai-stickers.webp', 'Several small anti-AI stickers'], 
+                ['christmas-sticker-commission-2026.webp', 'Christmas sticker with two people holding cats in front of a christmas tree'], 
+                ['silly-goose-sticker.webp', '1930s cartoon goose stick with text'],] as Array<[String, String]>,
+        characters: [['glass-case.webp', 'Person trapped in a glass case on a busy street'],
+                ['falling.webp', 'Person falling through an abstract void below two circular windows'],
+                ['roof-monster.webp', 'Beetle like monster on a roof in the dark'],
+                ['aroace-cat.webp', 'Cat coloured with the aroace flag colours'], 
+                ['bi-pigeon.webp', 'Pigeon coloured with the bisexual flag colours'],
+                ['enby-frog.webp', 'Frog coloured with the non-binary flag colours'],
+                ['aahhhhhh.webp', 'Bloodied face screaming through a mask'],
+                ['cauldron.webp', '1930s cartoon cauldron on simple background'],
+                ['lollipop.webp', '1930s cartoon lollipop on simple background'],
+                ['ghost.webp', '1930s cartoon ghost on simple background'],
+                ['blood-moon.webp', '1930s cartoon bleeding moon on simple background'],
+                ['pumpkin.webp', '1930s cartoon pumpkin on simple background'],
+                ['bat.webp', '1930s cartoon humanoid bat on simple background'],
+                ['spider.webp', '1930s cartoon spider catching a fly on simple background'],
+                ['bauble.webp', '1930s cartoon dazed bauble on simple background'],
+                ['exam.webp', '1930s cartoon exam on white'],
+                ['radio.webp', '1930s cartoon radio on white'],
+                ['messages.webp', '1930s cartoon message bubble on white'],
+                ['book.webp', '1930s cartoon book on white'],
+                ['i-pod.webp', '1930s cartoon I-Pod on white'],
+                ['magnifying-glass.webp', '1930s cartoon magnifying glass on white'],
+                    ] as Array<[String, String]>,
+        other: [['recursive-brain.webp', 'A brain inside of two encircling curved arrows']] as Array<[String, String]>,
       };
     },
 
     async beforeMount() {
       this.portfolioWidthStringPercentage = this.portfolioWidth.toString() + "%";
+      // move to top of page
+      document.body.scrollTop = 0; // For Safari
+      document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
     },
   });
 </script>
@@ -38,18 +70,17 @@
 <template>
   <header-footer-page>
     <div class="page">
-<!-- 
-      <div class="sidebar">
-        <a href="#fan-art">Fan Art</a>
-        <a href="#paintings">Paintings</a>
-        <a href="#cards-invites-posters">Cards, Invites and Posters</a>
-        <a href="#stickers">Stickers</a>
-        <a href="#characters">Characters</a>
-        <a href="#other">Other</a>
-      </div> -->
 
       <div class="main-page">
         <h1>Portfolio</h1>
+        <nav>
+          <a href="#fan-art">Fan Art</a>
+          <a href="#paintings">Paintings</a>
+          <a href="#cards-invites-posters">Cards, Invites and Posters</a>
+          <a href="#stickers">Stickers</a>
+          <a href="#characters">Characters</a>
+          <a href="#other">Other</a>
+        </nav>
         <p>Note: pieces may fit into multiple categories but will appear in their most prominent category.</p>
         
         <div class="nav-anchor" id="fan-art"></div>
@@ -76,8 +107,8 @@
         <h3>Other</h3>
         <grid :columns="gridColumns" :gridWidthPercentage="portfolioWidth" :images="other"></grid>
       </div>
-
     </div>
+    <jump-top></jump-top>
   </header-footer-page>
 </template>
 
@@ -87,19 +118,16 @@
   display: flex;
 }
 
-.sidebar {
-  position: fixed;
-  overflow-y: scroll;
-  scrollbar-color: var(--darkest-cream) var(--dark-background-cream);
-  /* Put scrollbar on the left of the element */
-  direction: rtl;
-  background-color: var(--dark-background-cream);
-  min-width: 15%;
-  max-width: 40%;
-  width: fit-content;
-  height: 90%;
-  margin-bottom: 20px;
-  text-align: left;
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  width: 80%;
+  margin: auto;
+  justify-content: center;
+}
+
+a {
+  margin: 10px;
 }
 
 /* https://www.geeksforgeeks.org/css/how-to-set-offset-an-html-anchor-element-to-adjust-fixed-header-in-css/ */
@@ -112,20 +140,6 @@
 
 .main-page {
   width: 100%;
-}
-
-a {
-  display: block;
-  padding: 25px;
-  color: black;
-  text-decoration: none;
-  border-bottom: 1px solid var(--border-grey);
-  border-right: 1px solid var(--border-grey);
-}
-
-a:hover {
-  color: white;
-  background-color: var(--darkest-cream);
 }
 
 h2, h3 {

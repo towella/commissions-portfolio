@@ -50,7 +50,7 @@ img {
   object-fit: contain;
 }
 
-@media (max-width: 710px) {
+@media (max-width: 870px) {
   h1 {
     font-size: 30px;
   }

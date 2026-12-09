@@ -9,6 +9,7 @@ import HeaderFooterPage from './components/HeaderFooterPage.vue'
 import Grid from './components/Grid.vue'
 import PricingBlock from './components/PricingBlock.vue'
 import Accordion from './components/Accordion.vue'
+import JumpTop from './components/JumpTop.vue'
 
 const app = createApp(App)
 app.component('site-header', SiteHeader)
@@ -17,4 +18,5 @@ app.component('header-footer-page', HeaderFooterPage)
 app.component('grid', Grid)
 app.component('pricing-block', PricingBlock)
 app.component('accordion', Accordion)
+app.component('jump-top', JumpTop)
 app.use(router).mount('#app')

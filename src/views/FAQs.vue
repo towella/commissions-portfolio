@@ -1,4 +1,18 @@
 <script lang="ts">
+  import { defineComponent } from 'vue';
+
+  export default defineComponent({
+      data() {
+          return {
+          };
+      },
+
+      async beforeMount() {
+        // move to top of page
+        document.body.scrollTop = 0; // For Safari
+        document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
+      },
+  });
 </script>
 
 <template>

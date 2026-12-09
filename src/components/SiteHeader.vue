@@ -3,6 +3,7 @@
     export default defineComponent({
         data() {
             return {
+                commsOpen: true as Boolean,
             };
         },
 
@@ -19,6 +20,8 @@
         </div>
 
         <nav id="header-options">
+            <p v-if="commsOpen" class="commissions-indicator" id="open">Comms OPEN!</p>
+            <p v-else class="commissions-indicator" id="closed">Comms Closed :(</p>
             <router-link class="header-option" :to="{name: 'Portfolio'}">Portfolio</router-link>
             <router-link class="header-option" :to="{name: 'Pricing'}">Rates and Pricing</router-link>
             <router-link class="header-option" :to="{name: 'FAQs'}">FAQs</router-link>
@@ -33,8 +36,11 @@
             <a id="handle" href="https://www.instagram.com/_ant_art__">@_AnT_Art__</a>
         </div>
 
-        <!-- Hamburger -->
-        <input id="toggle" type="checkbox"></input>
+        <div id="right-header-wrapper">
+            <p v-if="commsOpen" class="commissions-indicator" id="open">Comms OPEN!</p>
+            <p v-else class="commissions-indicator" id="closed">Comms Closed :(</p>
+            <!-- Hamburger -->
+            <input id="toggle" type="checkbox"></input>
 
             <label for="toggle" class="hamburger">
                 <div class="top-bun"></div>
@@ -54,6 +60,7 @@
                     </nav>
                 </div>
             </div>
+        </div>
     </div>
 </template>
 
@@ -70,6 +77,11 @@
 
 #minimal-header {
     display: none;
+}
+
+#right-header-wrapper {
+    display: flex;
+    align-items: center;
 }
 
 #logo-wrapper {
@@ -95,6 +107,25 @@
     text-decoration: none;
 }
 
+.commissions-indicator {
+    border-width: 3px;
+    border-style: solid;
+    border-radius: 10px;
+    text-align: center;
+    padding: 8px;
+    margin-right: 10px;
+}
+
+#open {
+    color: var(--open);
+    border-color: var(--open);
+}
+
+#closed {
+    color: var(--closed);
+    border-color: var(--closed);
+}
+
 #header-options {
     display: flex;
 }
@@ -112,7 +143,7 @@
     background-color: var(--dark-background-cream);
 }
 
-@media (max-width: 710px) {
+@media (max-width: 870px) {
     #normal-header {
         display: none;
     }
@@ -137,7 +168,7 @@
     .hamburger {
         display: block;
         z-index: 5;
-        margin-right: 20px;
+        margin: 0 20px;
     }
 
     .hamburger div {
@@ -153,23 +184,28 @@
     .nav {
         position: fixed;
         width: 100%;
-        height: 100%;
+        height: 100vh;
         background-color: var(--dark-background-cream);
         top: -100%; left: 0; right: 0; bottom: 0;
-        overflow: hidden;
+        overflow: wrap;
         transition: all 0.3s ease-in-out;
         transform: scale(0);
     }
 
     .nav-wrapper {
         position: relative;
-        overflow: hidden;
-        height: 100%;
+        overflow: wrap;
+        height: 100vh;
     }
 
     nav {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
         margin-top: 15%;
         text-align: left;
+        height: 75%;
+        overflow: wrap;
     }
 
     .header-option {

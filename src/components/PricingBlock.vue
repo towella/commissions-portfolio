@@ -8,14 +8,14 @@
         },
 
         props: {
-            src: {type: String, required: true},
+            src: [String, String],
         }
     });
 </script>
 
 <template>
     <div class="block">
-        <img :src="src">
+        <img v-if="src" :src="src[0]" :alt="src[1]">
         <div>
             <slot></slot>
         </div>
@@ -37,7 +37,7 @@ img {
     max-width: 40%;
 }
 
-@media (max-width: 710px) {
+@media (max-width: 870px) {
     .block {
         width: 80%;
     }

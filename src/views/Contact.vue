@@ -1,4 +1,18 @@
 <script lang="ts">
+  import { defineComponent } from 'vue';
+
+  export default defineComponent({
+      data() {
+          return {
+          };
+      },
+
+      async beforeMount() {
+        // move to top of page
+        document.body.scrollTop = 0; // For Safari
+        document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
+      },
+  });
 </script>
 
 <template>
@@ -11,7 +25,7 @@
       </div>
       <div class="contact">
         <img id="gmail-img" src="../assets/icons/gmail.webp" alt="Gmail logo">
-        <p id="email-contact">EMAIL@gmail.com</p>
+        <a id="email-contact" href="mailto:antartcommission@gmail.com">antartcommissions@gmail.com</a>
       </div>
     </div>
   </header-footer-page>
@@ -20,7 +34,7 @@
 <style scoped>
 .contacts {
   display: flex;
-  width: 80%;
+  max-width: 80%;
   flex-flow: row wrap;
   margin: auto;
   padding: 20px;
@@ -41,7 +55,23 @@ img {
   margin-right: 20px;
 }
 
-#instagram-contact {
+a {
   margin-left: 10px;
+}
+
+@media (max-width: 870px) {
+  .contact {
+    padding: 0;
+  }
+
+  a {
+    font-size: 15px;
+    margin: 0;
+  }
+
+  img {
+    max-width: 40px;
+    margin-left: 0;
+  }
 }
 </style>

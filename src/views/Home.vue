@@ -5,9 +5,17 @@
     data() {
       return {
         commissionsOpen: true as Boolean,
-        recentWork: ["christmas-card-commission-2026.webp", "moment-of-the-blessing.webp",
-                    "anti-ai-stickers.webp", "lechonk-and-swadloon.webp"] as Array<String>,
+        recentWork: [["christmas-card-commission-2026.webp", "Christmas card with two people holding cats in front of a christmas tree"], 
+                    ["moment-of-the-blessing.webp", "Divine creature tearing it's chest open, giving light to a small town"],
+                    ["anti-ai-stickers.webp", "Several small anti-AI stickers"], 
+                    ["lechonk-and-swadloon.webp", "The Pokemon Lechonk and Swadloon cuddled up under a tree in the sun"],] as Array<[String, String]>,
       };
+    },
+
+    async beforeMount() {
+        // move to top of page
+        document.body.scrollTop = 0; // For Safari
+        document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
     },
 
     props: {
@@ -30,7 +38,7 @@
     <h2>Recent Work:</h2>
     <grid id="recents" :columns="recentWork.length" :gridWidthPercentage="90" :images="recentWork" />
 
-    <pricing-block src="./src/assets/no-ai.webp">
+    <pricing-block :src="['./src/assets/no-ai.webp', 'Anti-ai icon']">
       <div id="ai-disclaimer-centerer">
         <p>AnT Art is strongly and proudly anti generative AI in all its forms.</p>
       </div>
@@ -76,7 +84,7 @@ h2 {
   align-items: center;
 }
 
-@media (max-width: 710px) {
+@media (max-width: 870px) {
   .commissions-indicator {
     border-width: 5px;
   }

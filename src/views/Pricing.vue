@@ -1,58 +1,143 @@
 <script lang="ts">
+  import { defineComponent } from 'vue';
+
+  export default defineComponent({
+      data() {
+          return {
+          };
+      },
+
+      async beforeMount() {
+        // move to top of page
+        document.body.scrollTop = 0; // For Safari
+        document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
+      },
+  });
 </script>
 
 <template>
   <header-footer-page>
     <div class="page">
 
-      <!-- <div class="sidebar">
-        <a href="#single-char-no-bg">Single Character (No Background)</a>
-        <a href="#single-char-simple-bg">Single Character (Simple Background)</a>
-        <a href="#single-char-complex-bg">Single Character (Complex Background)</a>
-        <a href="#painting">Painting</a>
-        <a href="#simple-card">Simple Card</a>
-      </div> -->
-
       <div class="main-page">
         <h1 id="page-title">Rates and Pricing</h1>
+        <nav>
+          <!-- <a href="#non-human">Animal/Non-Humanoid Character/Object</a>
+          <a href="#headshot">Headshot</a>
+          <a href="#bust-waist-up">Partial Body</a>
+          <a href="#full-body">Full Body</a>
+          <a href="#no-bg">No Background/Single Sticker</a>
+          <a href="#simple-bg">Simple Background</a>
+          <a href="#complex-bg">Complex Background</a>
+          <a href="#painting">Painting</a>
+          <a href="#simple-card">Simple Card</a>
+          <a href="#detailed-card">Complex Card</a>
+          <a href="#poster-invite">Poster/Invite</a> -->
+          <a href="#non-human">Characters</a>
+          <a href="#simple-bg">Backgrounds</a>
+          <a href="#painting">Styles</a>
+          <a href="#simple-card">Cards</a>
+          <a href="#poster-invite">Posters/Invites</a>
+        </nav>
+        <p class="info-text">Below you can find my pricing for the different parts of a commission! Choose your type and number of character(s) (if any), then select an art type (normal background, painting, card). Prices are subject to some negotiation.</p>
+        <p class="info-text">If you have any questions about how pricing works please contact me! :)</p>
 
-        <div class="nav-anchor" id="single-char-no-bg"></div>
-        <pricing-block src="./src/assets/logo.svg">
-          <h2 >Single Character (No Background)</h2>
-          <p>Price: $xx.xx</p>
-          <p>Some description text</p>
+        <div class="nav-anchor" id="non-human"></div>
+        <pricing-block :src="['./src/assets/art/roof-monster.webp', 'Beetle like monster on a roof in the dark']">
+          <h2>Animal/Non-Humanoid Character/Object</h2>
+          <p>Base Price: $75 AUD</p>
+          <p>An animal, anthro character or otherwise non-humanoid character. Alternatively, a single salient object. (Does not include background).</p>
         </pricing-block>
 
-        <div class="nav-anchor" id="single-char-simple-bg"></div>
-        <pricing-block src="./src/assets/logo.svg">
-          <h2>Single Character (Simple Background)</h2>
-          <p>Price: $xx.xx</p>
-          <p>Some description text</p>
+        <div class="nav-anchor" id="headshot"></div>
+        <pricing-block :src="['./src/assets/art/aahhhhhh.webp', 'Bloodied face screaming through a mask']">
+          <h2>Headshot</h2>
+          <p>Base Price: $75 AUD</p>
+          <p>Headshot of a humanoid character or creature. Great for profile pictures! ($110 for a pair/couple pfp set) :)</p>
         </pricing-block>
 
-        <div class="nav-anchor" id="single-char-complex-bg"></div>
-        <pricing-block src="./src/assets/logo.svg">
-          <h2>Single Character (Complex Background)</h2>
-          <p>Price: $xx.xx</p>
-          <p>Some description text</p>
+        <div class="nav-anchor" id="bust-waist-up"></div>
+        <pricing-block>
+          <h2>Partial Body</h2>
+          <p>Base Price: $100 AUD</p>
+          <p>Bust or waist up image of a humanoid character or creature.</p>
         </pricing-block>
+
+        <div class="nav-anchor" id="full-body"></div>
+        <pricing-block :src="['./src/assets/art/hugh-morris.webp', 'Human full body \'mii\' character from the game Tomodachi Life']">
+          <h2>Full Body</h2>
+          <p>Base Price: $125 AUD</p>
+          <p>Full body image of a humanoid character or creature.</p>
+        </pricing-block>
+
+        <!-- Other characters here -->
+
+        <hr width="70%" color="grey" size="2">
+
+        <div class="nav-anchor" id="no-bg"></div>
+        <pricing-block :src="['./src/assets/art/exam.webp', 'Evil anthropomorphised exam 1930s cartoon with white background']">
+          <h2 >No Background/Single Sticker</h2>
+          <p>Base Price: Free</p>
+          <p>Full white or transparent background.</p>
+          <p>Good for stickers!</p>
+        </pricing-block>
+
+        <div class="nav-anchor" id="simple-bg"></div>
+        <pricing-block :src="['./src/assets/art/spider.webp', '1930s cartoon spider catching a fly on simple background']">
+          <h2>Simple Background</h2>
+          <p>Base Price: $25 AUD</p>
+          <p>A block colour background or very simple design.</p>
+        </pricing-block>
+
+        <div class="nav-anchor" id="complex-bg"></div>
+        <pricing-block :src="['./src/assets/art/hometown-lake.webp', 'Kris and Susie from Deltarune at the hometown lake']">
+          <h2>Complex Background</h2>
+          <p>Base Price: $175 AUD</p>
+          <p>A fully drawn and rendered background.</p>
+        </pricing-block>
+
+        <hr width="70%" color="grey" size="2">
 
         <div class="nav-anchor" id="painting"></div>
-        <pricing-block src="./src/assets/logo.svg">
+        <pricing-block :src="['./src/assets/art/moment-of-the-blessing.webp', 'Divine creature tearing it\'s chest open, giving light to a small town']">
           <h2>Painting</h2>
-          <p>Price: $xx.xx</p>
-          <p>Some description text</p>
+          <p>Base Price: $380 AUD</p>
+          <p>Includes a full background and single human or non-human character. Additional characters, humans, animals, etc may increase Base Price and time for completion. Exact Base Price may vary depending on size and complexity.</p>
         </pricing-block>
+
+        <div class="nav-anchor" id="lineart"></div>
+        <pricing-block :src="['./src/assets/art/christmas-sticker-commission-2026.webp', 'Christmas sticker with two people holding cats in front of a christmas tree']">
+          <h2>Lineart</h2>
+          <p>Base Price: -40%</p>
+          <p>Just a clean lineart with white or no background. No colour, rendering or lighting.</p>
+        </pricing-block>
+
+        <hr width="70%" color="grey" size="2">
 
         <div class="nav-anchor" id="simple-card"></div>
-        <pricing-block src="./src/assets/logo.svg">
+        <pricing-block :src="['./src/assets/art/18th-flowers-card.webp', '18th birthday card with flowers and decorative front']">
           <h2>Simple Card</h2>
-          <p>Price: $xx.xx</p>
-          <p>Some description text</p>
+          <p>Base Price: $50 AUD</p>
+          <p>Block/minimal background with a simple cover (e.g. text as shown) and an optional back cover element. Additional animals, humans and characters cost as previously indicated</p>
+        </pricing-block>
+
+        <div class="nav-anchor" id="detailed-card"></div>
+        <pricing-block :src="['./src/assets/art/adulting-card.webp', 'Messy prison cell with alcohol, drugs and other detritus']">
+          <h2>Detailed Card</h2>
+          <p>Base Price: $90 AUD</p>
+          <p>Full front and back design including a background. Additional animals, humans and characters cost as previously indicated.</p>
+        </pricing-block>
+
+        <div class="nav-anchor" id="poster-invite"></div>
+        <pricing-block :src="['./src/assets/art/musical-poster.webp', 'Poster for the musical \'But I Didn\'t\'']">
+          <h2>Poster/Invite</h2>
+          <p>Base Price: $45 AUD</p>
+          <p>Simple background with hand drawn title text, object/character of your choice (if desired) and with room for you to add custom text (not included).</p>
+          <p>(Please Note: If the poster/invite is for use as an advertisement, this falls under commercial use within my ToS and will cost more as a result).</p>
         </pricing-block>
       </div>
-
     </div>
+    <jump-top></jump-top>
   </header-footer-page>
 </template>
 
@@ -88,21 +173,25 @@
   width: 100%;
 }
 
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  width: 80%;
+  margin: auto;
+  justify-content: center;
+}
+
 a {
-  display: block;
-  padding: 25px;
-  color: black;
-  text-decoration: none;
-  border-bottom: 1px solid var(--border-grey);
-  border-right: 1px solid var(--border-grey);
+  margin: 10px;
 }
 
-a:hover {
-  color: white;
-  background-color: var(--darkest-cream);
+.info-text {
+  width: 80%;
+  margin: 20px auto;
+  text-align: center;
 }
 
-@media (max-width: 710px) {
+@media (max-width: 870px) {
   h2 {
     font-size: 20px;
   }

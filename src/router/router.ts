@@ -5,7 +5,7 @@ import Pricing from '../views/Pricing.vue'
 import FAQs from '../views/FAQs.vue'
 import ToS from '@/views/ToS.vue'
 import Contact from '@/views/Contact.vue'
-import NotFound from '../views/NotFound.vue'
+//import NotFound from '../views/NotFound.vue'
 
 const rootPath = '/commissions-portfolio'
 const routes = [
@@ -42,7 +42,7 @@ const routes = [
 { 
     path: '/:pathMatch(.*)*',
     name: 'NotFound',
-    component: NotFound 
+    component: Home
 
 }]
 

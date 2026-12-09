@@ -8,14 +8,15 @@
         },
 
         props: {
-            src: [String, String],
+            src: String,
+            alt: String,
         }
     });
 </script>
 
 <template>
     <div class="block">
-        <img v-if="src" :src="src[0]" :alt="src[1]">
+        <img v-if="src" :src="src" :alt="alt">
         <div>
             <slot></slot>
         </div>

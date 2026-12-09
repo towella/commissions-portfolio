@@ -5,7 +5,7 @@
         data() {
             return {
                 // layout
-                rows: [] as Array<Array<[String, String] | undefined>>,
+                rows: [] as Array<Array<[String, String]>>,
 
                 // styling
                 gridColumnWidth: "" as String,
@@ -21,13 +21,13 @@
 
         methods: {
             async getRows() {
-                let row: Array<[String, String] | undefined> = [];
+                let row: Array<[String, String]> = [];
                 for (let i: number = 0; i < this.images.length; i++) {
                     if (i % this.columns == 0 && i != 0) {
                         this.rows.push(row);
                         row = [];
                     }
-                    row.push(this.images[i]);
+                    row.push(this.images[i]!);
                 }
                 this.rows.push(row);
             }
@@ -36,7 +36,7 @@
         props: {
             // specifying props this way forces them to be provided (won't be undefined)
             columns: {type: Number, required: true},
-            images: {type: Array<[String, String] | undefined>, required: true},
+            images: {type: Array<[String, String]>, required: true},
             gridWidthPercentage: Number,
         },
     });
@@ -45,7 +45,7 @@
 <template>
     <div class="grid">
         <div class="row" v-for="r in rows">
-                <img v-for="c in r" loading="lazy" :src="'./src/assets/art/'+c[0]" :alt="c[1]">
+                <img v-for="c in r" loading="lazy" :src="'./src/assets/art/'+c[0]" :alt?="c[1]">
         </div>
     </div>
 </template>

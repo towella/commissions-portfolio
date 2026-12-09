@@ -1,11 +1,10 @@
 <script lang="ts">
     import { defineComponent } from 'vue';
-    import { publicPath } from '../../vite.config'
 
     export default defineComponent({
         data() {
             return {
-                pathToPublic: publicPath,
+                pathToPublic: '/commissions-portfolio/',
 
                 // layout
                 rows: [] as Array<Array<[String, String]>>,

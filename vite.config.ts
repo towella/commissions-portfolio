@@ -21,9 +21,3 @@ export default defineConfig({
 // https://cli.vuejs.org/guide/html-and-static-assets.html#the-public-folder
 // https://cli.vuejs.org/guide/deployment.html#previewing-locally
 export let publicPath = process.env.NODE_ENV === 'production' ? '/commissions-portfolio/' : '/';
-
-module.exports = {
-  publicPath: process.env.NODE_ENV === 'production'
-    ? '/commissions-portfolio/'
-    : '/'
-}

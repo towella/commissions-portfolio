@@ -38,7 +38,7 @@
     <h2>Recent Work:</h2>
     <grid id="recents" :columns="recentWork.length" :gridWidthPercentage="90" :images="recentWork" />
 
-    <pricing-block src="./src/assets/no-ai.webp" alt="Anti-ai icon">
+    <pricing-block src="no-ai.webp" alt="Anti-ai icon">
       <div id="ai-disclaimer-centerer">
         <p>AnT Art is strongly and proudly anti generative AI in all its forms.</p>
       </div>

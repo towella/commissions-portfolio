@@ -4,18 +4,18 @@
   export default defineComponent({
       data() {
           return {
-            nonHuman: ['./src/assets/art/roof-monster.webp', 'Beetle like monster on a roof in the dark'],
-            headshot: ['./src/assets/art/aahhhhhh.webp', 'Bloodied face screaming through a mask'],
+            nonHuman: ['roof-monster.webp', 'Beetle like monster on a roof in the dark'],
+            headshot: ['aahhhhhh.webp', 'Bloodied face screaming through a mask'],
             // bust:
-            full: ['./src/assets/art/hugh-morris.webp', 'Human full body \'mii\' character from the game Tomodachi Life'],
-            noBg: ['./src/assets/art/exam.webp', 'Evil anthropomorphised exam 1930s cartoon with white background'],
-            simpleBg: ['./src/assets/art/spider.webp', '1930s cartoon spider catching a fly on simple background'],
-            complexBg: ['./src/assets/art/hometown-lake.webp', 'Kris and Susie from Deltarune at the hometown lake'],
-            painting: ['./src/assets/art/moment-of-the-blessing.webp', 'Divine creature tearing it\'s chest open, giving light to a small town'],
-            lineart: ['./src/assets/art/christmas-sticker-commission-2026.webp', 'Christmas sticker with two people holding cats in front of a christmas tree'],
-            simpleCard: ['./src/assets/art/18th-flowers-card.webp', '18th birthday card with flowers and decorative front'],
-            complexCard: ['./src/assets/art/adulting-card.webp', 'Messy prison cell with alcohol, drugs and other detritus'],
-            posterInvite: ['./src/assets/art/musical-poster.webp', 'Poster for the musical \'But I Didn\'t\''],
+            full: ['hugh-morris.webp', 'Human full body \'mii\' character from the game Tomodachi Life'],
+            noBg: ['exam.webp', 'Evil anthropomorphised exam 1930s cartoon with white background'],
+            simpleBg: ['spider.webp', '1930s cartoon spider catching a fly on simple background'],
+            complexBg: ['hometown-lake.webp', 'Kris and Susie from Deltarune at the hometown lake'],
+            painting: ['moment-of-the-blessing.webp', 'Divine creature tearing it\'s chest open, giving light to a small town'],
+            lineart: ['christmas-sticker-commission-2026.webp', 'Christmas sticker with two people holding cats in front of a christmas tree'],
+            simpleCard: ['18th-flowers-card.webp', '18th birthday card with flowers and decorative front'],
+            complexCard: ['adulting-card.webp', 'Messy prison cell with alcohol, drugs and other detritus'],
+            posterInvite: ['musical-poster.webp', 'Poster for the musical \'But I Didn\'t\''],
           };
       },
 

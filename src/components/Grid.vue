@@ -1,9 +1,12 @@
 <script lang="ts">
     import { defineComponent } from 'vue';
+    import { publicPath } from '../../vite.config'
 
     export default defineComponent({
         data() {
             return {
+                pathToPublic: publicPath,
+
                 // layout
                 rows: [] as Array<Array<[String, String]>>,
 
@@ -45,7 +48,7 @@
 <template>
     <div class="grid">
         <div class="row" v-for="r in rows">
-                <img v-for="c in r" loading="lazy" :src="'./src/assets/art/'+c[0]" :alt?="c[1]">
+                <img v-for="c in r" loading="lazy" :src="pathToPublic+c[0]" :alt="''+c[1]">
         </div>
     </div>
 </template>

@@ -1,9 +1,11 @@
 <script lang="ts">
     import { defineComponent } from 'vue';
+    import { publicPath } from '../../vite.config'
 
     export default defineComponent({
         data() {
             return {
+                pathToPublic: publicPath,
             };
         },
 
@@ -16,7 +18,7 @@
 
 <template>
     <div class="block">
-        <img v-if="src" :src="src" :alt="alt">
+        <img v-if="src" :src="pathToPublic+src" :alt="alt">
         <div>
             <slot></slot>
         </div>

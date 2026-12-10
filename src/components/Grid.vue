@@ -5,7 +5,7 @@
         data() {
             return {
                 // https://stackoverflow.com/questions/71083110/vue-uncaught-referenceerror-process-is-not-defined
-                pathToPublic: import.meta.env.BASE_URL,
+                pathToPublic: import.meta.env.BASE_URL + "art/",
 
                 // layout
                 rows: [] as Array<Array<[String, String]>>,

@@ -25,7 +25,7 @@
       </div>
       <div class="contact">
         <img id="gmail-img" src="../assets/icons/gmail.webp" alt="Gmail logo">
-        <a id="email-contact" href="mailto:antartcommission@gmail.com">antartcommissions@gmail.com</a>
+        <a id="email-contact" href="mailto:antartcommissions@gmail.com">antartcommissions@gmail.com</a>
       </div>
     </div>
   </header-footer-page>

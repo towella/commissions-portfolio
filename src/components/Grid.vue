@@ -55,24 +55,30 @@
 
 <style scoped>
 .grid {
+    display: flex;
+    flex-direction: column;
     width: v-bind('gridWidthPercentageOfPage');
     margin: 20px auto;
     padding: 20px;
     background-color: var(--dark-background-cream);
     border-radius: 10px;
+    gap: var(--grid-column-and-row-spacing);
 }
 
 .row {
     display: flex;
-    /* padding: var(--grid-column-and-row-spacing); */
-    justify-content: space-evenly;
+    justify-content: center;
+    gap: var(--grid-column-and-row-spacing);
 }
 
 img {
+    display: flex;
+    flex: 1;
+    padding: 3px;
+    margin: 0;
     /* https://stackoverflow.com/questions/47322875/vue-js-dynamic-style-with-variables */
-    width: v-bind('gridColumnWidth');
-    padding: var(--grid-column-and-row-spacing);
-    object-fit: contain;
+    max-width: v-bind('gridColumnWidth');
+    min-width: 0;
     transition: padding 0.5s;
 }
 

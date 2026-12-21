@@ -5,10 +5,10 @@
     data() {
       return {
         commissionsOpen: true as Boolean,
-        recentWork: [["christmas-card-commission-2026.webp", "Christmas card with two people holding cats in front of a christmas tree"], 
-                    ["moment-of-the-blessing.webp", "Divine creature tearing it's chest open, giving light to a small town"],
-                    ["anti-ai-stickers.webp", "Several small anti-AI stickers"], 
-                    ["lechonk-and-swadloon.webp", "The Pokemon Lechonk and Swadloon cuddled up under a tree in the sun"],] as Array<[String, String]>,
+        recentWork: [["moment-of-the-blessing.webp", "Divine creature tearing it's chest open, giving light to a small town"],
+                    ["lechonk-and-swadloon.webp", "The Pokemon Lechonk and Swadloon cuddled up under a tree in the sun"],
+                    ["skulltula.webp", "The Skulltula enemy from the game Zelda: Ocarina of Time"],
+                    ["brain-frog.webp", "An unhappy mutated frog with a brain hanging out of its back"],] as Array<[String, String]>,
       };
     },
 
